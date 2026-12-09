@@ -26,7 +26,7 @@
     "aionanit"
   ],
   "requirements": [
-    "aionanit==0.0.0"
+    "aionanit @ git+https://github.com/wealthystudent/ha-nanit@f64685619917f8a2e210b5fa8df23689b186c515#subdirectory=packages/aionanit"
   ],
-  "version": "0.0.0"
+  "version": "1.15.0-sleep.6"
 }
